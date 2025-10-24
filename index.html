@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ophelia Dental - Modern Dental Care</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <div class="progress-bar" id="scrollProgressBar"></div>
+    
+    <header class="site-header" role="banner">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" aria-label="Ophelia Dental Home">
+                    <h1>Ophelia<span>Dental</span></h1>
+                </a>
+            </div>
+            <nav class="main-navigation" aria-label="Main Navigation">
+                <button class="menu-toggle" aria-controls="primary-menu" aria-expanded="false" aria-label="Toggle Menu">
+                    <span class="menu-icon"></span>
+                </button>
+                <ul class="primary-menu" id="primary-menu">
+                    <li class="current-menu-item"><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li class="menu-item-has-children">
+                        <a href="#" aria-haspopup="true" aria-expanded="false">Courses</a>
+                        <ul class="sub-menu" aria-label="Courses Submenu">
+                            <li><a href="#">Dental Hygiene</a></li>
+                            <li><a href="#">Advanced Dentistry</a></li>
+                            <li><a href="#">Patient Care</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="darkModeToggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon" aria-hidden="true"></i>
+                    <i class="fas fa-sun" aria-hidden="true"></i>
+                </button>
+                <a href="#" class="btn btn-outline">Log In</a>
+                <a href="#" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" aria-label="Hero Section">
+        <div class="hero-bg-elements" aria-hidden="true">
+            <div class="hero-blob"></div>
+            <div class="hero-circle"></div>
+            <div class="hero-dots"></div>
+            <div class="hero-gradient"></div>
+            <div class="hero-grid">
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+                <div class="grid-line"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-split-layout">
+                <div class="hero-content">
+                    <div class="content-wrapper">
+                        <div class="hero-badge" data-aos="fade-right">
+                            <span class="badge-icon" aria-hidden="true"><i class="fas fa-certificate"></i></span>
+                            <span class="badge-text">Trusted by 15,000+ professionals</span>
+                        </div>
+                        <span class="hero-tagline" data-aos="fade-up">Modern Dental Education</span>
+                        <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                            Transform Your <span class="gradient-text">Dental Practice</span> 
+                            <span class="highlight-text">With Expert Training</span>
+                        </h1>
+                        <p class="hero-description" data-aos="fade-up" data-aos-delay="200">
+                            Join thousands of dental professionals who have elevated their skills and practice with our comprehensive courses and resources.
+                        </p>
+                        <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+                            <a href="#courses" class="btn btn-primary btn-glow">
+                                <span class="btn-text">Explore Courses</span>
+                                <span class="btn-icon" aria-hidden="true"><i class="fas fa-arrow-right"></i></span>
+                            </a>
+                            <a href="#about" class="btn btn-outline btn-glass">
+                                <span class="btn-text">Learn More</span>
+                            </a>
+                        </div>
+                        
+                        <div class="glass-card" data-aos="fade-up" data-aos-delay="400" role="region" aria-label="Why Choose Us">
+                            <div class="card-header">
+                                <div class="card-icon" aria-hidden="true"><i class="fas fa-crown"></i></div>
+                                <div class="card-title">Why Choose Us</div>
+                            </div>
+                            <div class="card-body">
+                                <div class="feature-list">
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                        <span>Accredited Courses</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                        <span>Expert Instructors</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                        <span>Flexible Learning</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-scroll-indicator">
+                        <span>Scroll to explore</span>
+                        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                    </div>
+                </div>
+                
+                <div class="hero-media">
+                    <div class="media-container" data-aos="fade-left">
+                        <div class="image-wrapper">
+                            <div class="image-card">
+                                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="Dental Professional">
+                                <div class="image-card-overlay"></div>
+                            </div>
+                            
+                            <div class="floating-element tooth-element">
+                                <i class="fas fa-tooth"></i>
+                            </div>
+                            <div class="floating-element star-element">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="floating-element plus-element">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="stats-card">
+                            <div class="stats-header">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Our Impact</span>
+                            </div>
+                            <div class="stats-grid">
+                                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                                    <i class="fas fa-user-graduate stat-icon"></i>
+                                    <span class="stat-number count-up" data-count="15000">15,000+</span>
+                                    <span class="stat-label">Students</span>
+                                </div>
+                                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                                    <i class="fas fa-certificate stat-icon"></i>
+                                    <span class="stat-number count-up" data-count="50">50+</span>
+                                    <span class="stat-label">Courses</span>
+                                </div>
+                                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                                    <i class="fas fa-star stat-icon"></i>
+                                    <span class="stat-number count-up" data-count="4.8">4.8</span>
+                                    <span class="stat-label">Rating</span>
+                                </div>
+                                <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                                    <i class="fas fa-globe stat-icon"></i>
+                                    <span class="stat-number count-up" data-count="30">30+</span>
+                                    <span class="stat-label">Countries</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-badge">
+                            <div class="badge-content">
+                                <i class="fas fa-award"></i>
+                                <span>Certified</span>
+                            </div>
+                        </div>
+                        <div class="floating-card">
+                            <div class="card-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="card-text">Accredited</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-shape"></div>
+    </section>
+    
+    <!-- Floating Appointment Button -->
+    <div class="floating-btn">
+        <i class="fas fa-calendar-check"></i>
+        <span class="tooltip">Book Appointment</span>
+    </div>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Why Choose Ophelia Dental</h2>
+                <p>We combine expertise, innovation, and care to deliver the best dental solutions</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <h3>Expert Educators</h3>
+                    <p>Learn from industry-leading dental professionals with years of experience.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Certified Courses</h3>
+                    <p>Gain recognized certifications to advance your dental career.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3>Quality Products</h3>
+                    <p>Shop premium dental supplies and equipment for your practice.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community Support</h3>
+                    <p>Join our BuddyBoss community of dental professionals worldwide.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Elements Section -->
+    <section class="visual-elements-section" data-aos="fade-up" aria-label="Dental Excellence Features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Modern Dental Excellence</h2>
+                <p>Experience the future of dental care with our innovative approach</p>
+            </div>
+            <div class="visual-grid">
+                <div class="visual-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="visual-icon" aria-hidden="true">
+                        <i class="fas fa-teeth"></i>
+                    </div>
+                    <div class="visual-content">
+                        <h3>Advanced Technology</h3>
+                        <p>Utilizing cutting-edge dental technology for optimal results</p>
+                    </div>
+                    <div class="visual-bg-shape" aria-hidden="true"></div>
+                </div>
+                <div class="visual-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="visual-icon" aria-hidden="true">
+                        <i class="fas fa-smile-beam"></i>
+                    </div>
+                    <div class="visual-content">
+                        <h3>Beautiful Smiles</h3>
+                        <p>Creating confident smiles with personalized care</p>
+                    </div>
+                    <div class="visual-bg-shape" aria-hidden="true"></div>
+                </div>
+                <div class="visual-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="visual-icon" aria-hidden="true">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="visual-content">
+                        <h3>Certified Experts</h3>
+                        <p>Our team of highly qualified dental professionals</p>
+                    </div>
+                    <div class="visual-bg-shape" aria-hidden="true"></div>
+                </div>
+            </div>
+            <div class="parallax-container" data-aos="zoom-in" data-aos-delay="400">
+                <div class="parallax-element element-1" aria-hidden="true"></div>
+                <div class="parallax-element element-2" aria-hidden="true"></div>
+                <div class="parallax-element element-3" aria-hidden="true"></div>
+                <div class="parallax-content">
+                    <h3>Transforming Dental Care</h3>
+                    <p>Experience the perfect blend of art and science in modern dentistry</p>
+                    <a href="#" class="btn btn-glass">Discover More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Dental Shop</h2>
+                <p>Premium dental products for professionals and patients</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-badge">Sale</div>
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x300/e6f7ff/0099cc?text=Product+1" alt="Professional Dental Kit">
+                    </div>
+                    <div class="product-content">
+                        <h3>Professional Dental Kit</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(42)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="regular-price">$129.99</span>
+                            <span class="sale-price">$99.99</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x300/e6f7ff/0099cc?text=Product+2" alt="Electric Toothbrush">
+                    </div>
+                    <div class="product-content">
+                        <h3>Premium Electric Toothbrush</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(78)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="regular-price">$89.99</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-badge">New</div>
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x300/e6f7ff/0099cc?text=Product+3" alt="Whitening Kit">
+                    </div>
+                    <div class="product-content">
+                        <h3>Advanced Whitening Kit</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(36)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="regular-price">$69.99</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Add to Cart</a>
+                    </div>
+                </div>
+                <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="product-image">
+                        <img src="https://placehold.co/300x300/e6f7ff/0099cc?text=Product+4" alt="Dental Books">
+                    </div>
+                    <div class="product-content">
+                        <h3>Dental Education Books Set</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(52)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="regular-price">$149.99</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="section-footer">
+                <a href="#" class="btn btn-outline-primary">Visit Shop <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>What Our Students Say</h2>
+                <p>Hear from dental professionals who have transformed their practice with our courses</p>
+            </div>
+            <div class="testimonials-slider" data-aos="fade-up" data-aos-delay="100">
+                <div class="testimonial-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"The Advanced Dental Techniques course completely transformed my approach to complex procedures. The instructors were exceptional and the community support was invaluable."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://placehold.co/100x100/e6f7ff/0099cc?text=Dr.+S" alt="Dr. Sarah Johnson">
+                        <div class="author-info">
+                            <h4>Dr. Sarah Johnson</h4>
+                            <p>Dental Surgeon, Boston</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"As a practice manager, the Dental Practice Management course provided me with actionable strategies that increased our efficiency by 40% and patient satisfaction by 35%."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://placehold.co/100x100/e6f7ff/0099cc?text=M.+T" alt="Michael Thompson">
+                        <div class="author-info">
+                            <h4>Michael Thompson</h4>
+                            <p>Practice Manager, Chicago</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Advance Your Dental Career?</h2>
+                <p>Join thousands of dental professionals who have enhanced their skills and knowledge with Ophelia Dental.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary">Get Started Today</a>
+                    <a href="#" class="btn btn-outline-light">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-widgets">
+                <div class="footer-widget">
+                    <div class="footer-logo">
+                        <h2>Ophelia<span>Dental</span></h2>
+                    </div>
+                    <p>Providing exceptional dental education and products for professionals worldwide.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-widget">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Courses</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-widget">
+                    <h3>Courses</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Advanced Dental Techniques</a></li>
+                        <li><a href="#">Dental Practice Management</a></li>
+                        <li><a href="#">Patient Care Excellence</a></li>
+                        <li><a href="#">Dental Hygiene</a></li>
+                        <li><a href="#">Continuing Education</a></li>
+                    </ul>
+                </div>
+                <div class="footer-widget">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Dental Avenue, Suite 456, New York, NY 10001</li>
+                        <li><i class="fas fa-phone-alt"></i> (123) 456-7890</li>
+                        <li><i class="fas fa-envelope"></i> info@opheliadental.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2023 Ophelia Dental. All Rights Reserved.</p>
+                </div>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
